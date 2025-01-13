@@ -19,7 +19,7 @@ By continuing with logging in or signing up with a Goggle account, the user is a
 **Guest Log-in**
 By continuing as a guest, the users will still be able to save itineraries onto their device as well as share itineraries with other users that are signed-in with a Goggle account but they will not be able to have itineraries shared with them.
 
-![image](uploads/69594a168c410a8e8ce56d8d39a69637/image.png){width=264 height=540}
+![image](![image](https://github.com/user-attachments/assets/8cf927ec-0488-43ec-ad41-0a63c2952c51)){width=264 height=540}
 
 
 ## My Trips Page
